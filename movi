@@ -1,0 +1,47 @@
+HTML
+<div class="texto">
+    Use W A S D ou as Setas
+  </div>
+
+  <div id="player"></div>
+CSS
+body{
+      margin:0;
+      overflow:hidden;
+      background:#222;
+    }
+
+    /* Player */
+    #player{
+      width:70px;
+      height:70px;
+      background:cyan;
+      position:absolute;
+      top:100px;
+      left:100px;
+      border-radius:10px;
+    }
+
+    .texto{
+      color:white;
+      position:absolute;
+      top:10px;
+      left:10px;
+      font-size:20px;
+      font-family:Arial;
+    }
+JAVAESCRIPT
+
+const player = document.getElementById("player");
+
+    let x = 100;
+    let y = 100;
+
+    const velocidade = 5;
+
+    const teclas = {};
+
+    // Apertar tecla
+    document.addEventListener("keydown", function(evento){
+      teclas[evento.key] = true;
+    });
